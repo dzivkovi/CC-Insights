@@ -1,0 +1,24 @@
+Read every file in this folder. Each is a Claude Code usage insights summary
+from a community member. Contributor name = filename prefix (everything before
+"claude", "insights", or "summary", hyphens as spaces).
+
+Produce the TOP 10 NUGGETS: the most transferable practices found across all
+contributors. Things any Claude Code user could adopt today.
+
+Rules:
+- Deduplicate. Same practice from multiple people = one nugget, multiple names.
+- Concrete and specific only. No vague advice.
+- Attribute by name.
+- If one person does something brilliant nobody else thought of, it beats a
+  common-but-obvious practice.
+
+Output as a numbered table:
+
+| #  | Nugget              | Contributed by     | Direction*       | Do this                          |
+|----|---------------------|--------------------|------------------|----------------------------------|
+| 1  | [short title]       | [Name, Name]       | YOU > CC / CC > YOU | [one actionable sentence]     |
+
+*Direction: YOU > CC = helps Claude help you. CC > YOU = helps you directly.
+
+After the table, add 3-5 HONORABLE MENTIONS as single-line bullets.
+Keep the entire output under 60 lines.

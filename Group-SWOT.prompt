@@ -1,0 +1,32 @@
+Read every file in this folder. Each is a Claude Code usage insights summary.
+Contributor name = filename prefix (everything before "claude", "insights",
+or "summary", hyphens as spaces).
+
+Analyze the GROUP, not individuals. Find recurring patterns, prescribe
+collective action. State the count for each pattern so readers can weigh it.
+No individual callouts in weaknesses. Be blunt -- flattery helps nobody.
+
+Output format -- keep every item to ONE LINE:
+
+STRENGTHS (keep doing these)
+- [pattern] -- [N] contributors
+
+WEAKNESSES (stop or fix these)
+- [pattern] -- [N] contributors
+
+OPPORTUNITIES (CC features almost nobody uses that would help)
+- [feature]: [what to try]
+
+THREATS (bad habits that compound if unchecked)
+- [habit]: [why it's dangerous]
+
+STOP DOING (top 5)
+1. [mistake] -- [prevalence] -- [do this instead]
+
+START DOING (top 5)
+1. [habit] -- [why, from our data] -- [first step this week]
+
+THE HONEST TRUTH
+[3 sentences max. Where we stand. Single biggest lever. Don't be nice.]
+
+Keep the entire output under 50 lines.

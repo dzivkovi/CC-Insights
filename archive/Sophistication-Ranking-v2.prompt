@@ -1,0 +1,40 @@
+Read every .txt and .md file in this folder. Each is a Claude Code usage
+insights summary. Contributor name = filename prefix (everything before
+"claude", "insights", or "summary", hyphens as spaces).
+
+Rank these contributors by AI builder sophistication. Not a shame leaderboard
+-- a map of who cracked what, so everyone knows who to learn from.
+
+Score on six dimensions (1-5 scale), split into two tiers:
+
+THINKING (the builder's mind):
+  S = Systems Thinking -- seeing the whole picture, designing connected flows
+      not isolated tasks, understanding feedback loops and dependencies
+  D = Problem Decomposition -- breaking big problems into right-sized pieces,
+      specifying before building, diagnosing before fixing, scoping clearly
+  R = Resourcefulness -- creative application, lateral thinking, novel
+      combinations, using tools in ways nobody else considered
+
+PRACTICE (the builder's habits):
+  C = Compounding -- building reusable assets (skills, rules, specs, memory
+      systems) that make every future session smarter vs starting from scratch
+  V = Verification -- quality gates, testing discipline, adversarial checks,
+      multi-AI review, refusing to ship unvalidated work
+  A = Automation -- encoding manual corrections into machine-enforced rules
+      (hooks, headless runs, scheduled tasks, CI gates)
+
+Score on evidence in their summary, not session volume. 50 sessions with
+advanced techniques outranks 500 sessions of basic prompting. A non-coder
+who designs brilliant systems thinking scores high on S even without code.
+
+Output as a ranked table:
+
+| Rank | Name           | S | D | R | C | V | A | Total | Signature move (learn THIS from them) |
+|------|----------------|---|---|---|---|---|---|-------|---------------------------------------|
+| 1    | [Name]         | 4 | 5 | 3 | 5 | 4 | 4 | 25    | [one sentence]                        |
+
+After the table, add:
+GROUP SKILL MAP (5 lines max):
+- Strongest dimension across the group
+- Weakest dimension (biggest collective opportunity)
+- Most surprising outlier

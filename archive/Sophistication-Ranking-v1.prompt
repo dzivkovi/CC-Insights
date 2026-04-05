@@ -1,0 +1,28 @@
+Read every file in this folder. Each is a Claude Code usage insights summary.
+Contributor name = filename prefix (everything before "claude", "insights",
+or "summary", hyphens as spaces).
+
+Rank contributors by Claude Code sophistication. Not a shame leaderboard --
+a map of who cracked what, so everyone knows who to learn from.
+
+Dimensions (1-5 scale):
+  A = Automation (hooks, headless, scheduled tasks, custom commands)
+  B = Feature Breadth (agents, skills, CLAUDE.md, plan mode, MCP, etc.)
+  W = Workflow Complexity (multi-step pipelines, review gates, verification)
+  E = Error Recovery (systematic correction vs retry-and-hope)
+  C = CLAUDE.md Sophistication (behavioral rules vs blank slate)
+
+Score on evidence in their summary, not session volume. 50 sessions with
+advanced techniques outranks 500 sessions of basic prompting.
+
+Output as a ranked table:
+
+| Rank | Name           | A | B | W | E | C | Total | Signature move (learn THIS from them) |
+|------|----------------|---|---|---|---|---|-------|---------------------------------------|
+| 1    | [Name]         | 4 | 5 | 4 | 3 | 5 | 21    | [one sentence]                        |
+
+After the table, add:
+GROUP SKILL MAP (5 lines max):
+- Strongest dimension across the group
+- Weakest dimension (biggest collective opportunity)
+- Most surprising outlier

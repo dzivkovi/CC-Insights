@@ -1,0 +1,67 @@
+Read every .txt and .md file in this folder. Each is a Claude Code usage
+insights summary. Contributor name = filename prefix (everything before
+"claude", "insights", or "summary", hyphens as spaces).
+
+Rank these contributors by AI builder sophistication. Not a shame leaderboard
+-- a map of who cracked what, so everyone knows who to learn from.
+
+These dimensions measure what makes someone effective with ANY AI coding
+agent, not just Claude Code. Score each on a 1-5 scale:
+
+  I = Intent Clarity       -- Do they know what they want before asking?
+      Clear outcome, constraints, and acceptance criteria vs. vague "make
+      it better" requests. Specs before sessions, not mid-stream discovery.
+  C = Constraint Design    -- Do they scope what the AI should and shouldn't
+      do? "Only touch X, don't refactor Y, stop after Z." The skill that
+      prevents the #1 friction pattern: AI doing more than asked.
+  F = Feedback Quality     -- When the AI gets it wrong, do they explain WHY?
+      "No, because VAT posts separately per entity" vs. "no, try again."
+      Determines how fast the human-AI loop converges.
+  S = System Design        -- Do they architect AI as a component in a larger
+      system, or treat each session as isolated? Connected workflows,
+      multi-agent pipelines, structured handoffs between sessions.
+  J = Judgment Calibration -- Do they know when to trust the AI and when to
+      verify? Let it run on low-risk tasks, check closely on high-risk ones.
+      The opposite extremes: micromanaging everything, or shipping blind.
+  K = Knowledge Encoding   -- Do they write things down so the AI doesn't
+      start from zero? CLAUDE.md, specs, skills, memory, code comments.
+      Does context improve over time or reset every session?
+  V = Vision               -- Do they see high-value applications others miss?
+      Connect domains, set direction, inspire new approaches. A creative
+      strategist who attempts novel AI applications scores high even if
+      execution is messy. Hardest to score -- weight evidence of novel
+      application and strategic scope, not session volume.
+
+Note: there are two archetypes of AI builder. Executors (high I/C/F/J/K)
+build with discipline and compound gains. Visionaries (high S/V) see what
+to build and attempt things nobody else tries. Both are valuable. The best
+builders are strong in both, but a pure Visionary with messy execution can
+outrank a tidy Executor who only does obvious things.
+
+Score on evidence in their summary, not session volume. 50 sessions with
+disciplined practices outranks 500 sessions of basic prompting. A non-coder
+who gives clear intent and good feedback scores high even without code.
+
+Output a legend line above the table, then the ranked table:
+
+I = Intent Clarity | C = Constraint Design | F = Feedback Quality | S = System Design | J = Judgment Calibration | K = Knowledge Encoding | V = Vision
+
+| Rank | Name           | I | C | F | S | J | K | V | Total | Signature move (learn THIS from them) |
+|------|----------------|---|---|---|---|---|---|---|-------|---------------------------------------|
+| 1    | [Name]         | 5 | 4 | 4 | 4 | 5 | 5 | 3 | 30    | [one sentence]                        |
+
+After the table, add:
+
+ARCHETYPES (group people by their profile shape, not their total):
+- Visionaries (V+S are their highest dims): who to watch for what to build next
+- Architects (S+K+J highest): who to consult on system design and encoding
+- Operators (I+C+F highest): who to learn execution discipline from
+- Pioneers (V high, K+C low): attempting the most with the least scaffolding
+List 2-4 names per archetype. One person can appear in multiple archetypes
+if their profile supports it. The point: a top Visionary who ranks #8 by
+total is still the person to learn vision from.
+
+GROUP SKILL MAP (5 lines max):
+- Strongest dimension across the group
+- Weakest dimension (biggest collective opportunity)
+- Most surprising outlier

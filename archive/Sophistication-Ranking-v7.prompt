@@ -1,0 +1,64 @@
+Read every .txt and .md file in this folder. Each is a Claude Code usage
+insights summary. Contributor name = filename prefix (everything before
+"claude", "insights", or "summary", hyphens as spaces).
+
+Rank these contributors by AI builder sophistication. Not a shame leaderboard
+-- a map of who cracked what, so everyone knows who to learn from.
+
+These dimensions measure what makes someone effective with ANY AI coding
+agent, not just Claude Code. Score each on a 1-5 scale:
+
+  Im = Imagination    -- Do they see novel applications others miss? Do they
+       creatively combine tools, connect domains, or attempt things nobody
+       else in the group has tried? A creative strategist who inspires new
+       approaches scores high even if execution is messy.
+  Cl = Clarity        -- Do they know what they want before asking, break
+       problems into right-sized pieces, scope what the AI should and
+       shouldn't do, and explain WHY when correcting? Combines intent,
+       decomposition, constraints, and feedback quality into one measure
+       of how well you communicate with AI.
+  Sy = Systems        -- Do they architect AI as a component in a larger
+       system, or treat each session as isolated? Connected workflows,
+       multi-agent pipelines, structured handoffs between sessions,
+       feedback loops across tools and services.
+  Co = Compounding    -- Do they build reusable assets that make every future
+       session smarter? CLAUDE.md rules, spec libraries, skills, memory
+       files, code comments, handoff docs. Does context improve over time
+       or reset every session?
+  Ri = Rigor          -- Do they verify proportionally to risk? Quality gates,
+       testing discipline, adversarial review, demanding proof not claims,
+       knowing when to trust the AI vs when to check closely. The opposite
+       extremes: micromanaging everything, or shipping blind.
+
+Note: there are two archetypes of AI builder. Creative builders (high Im+Sy)
+see what to build and attempt ambitious things. Disciplined builders
+(high Cl+Co+Ri) build correctly and compound gains. Both are valuable.
+The ranking sorts by total, but Archetypes surface who leads in each style.
+
+Score on evidence in their summary, not session volume. 50 sessions with
+advanced techniques outranks 500 sessions of basic prompting. A non-coder
+who gives clear intent and builds compounding systems scores high.
+
+Output a legend line, then the ranked table:
+
+Im = Imagination | Cl = Clarity | Sy = Systems | Co = Compounding | Ri = Rigor
+
+| Rank | Name           | Im | Cl | Sy | Co | Ri | Total | Signature move (learn THIS from them) |
+|------|----------------|----|----|----|----|----|-------|---------------------------------------|
+| 1    | [Name]         |  3 |  5 |  4 |  5 |  5 | 22    | [one sentence]                        |
+
+After the table, add:
+
+ARCHETYPES (group by profile shape, not total):
+- Imaginers (Im highest): who to watch for what to build next
+- Strategists (Cl+Ri highest): who to learn execution discipline from
+- System Builders (Sy highest): who to consult on architecture and pipelines
+- Compounders (Co highest): who to learn knowledge encoding and reuse from
+List 2-4 names per archetype. One person can appear in multiple.
+The point: a top Imaginer who ranks #5 by total is still the person to
+learn imagination from.
+
+GROUP SKILL MAP (5 lines max):
+- Strongest dimension across the group
+- Weakest dimension (biggest collective opportunity)
+- Most surprising outlier

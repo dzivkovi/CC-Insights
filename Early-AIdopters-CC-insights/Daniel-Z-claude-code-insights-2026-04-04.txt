@@ -1,0 +1,23 @@
+Claude Code Insights - 80 sessions, 1,431 messages, 128 commits
+==================================================================
+
+WHAT I'M DOING WELL
+- Using a second AI (Codex) as an independent reviewer before committing. This catches scope creep and over-engineering that a single-AI loop misses.
+- Building reusable slash commands (/debrief, /guardrail) and treating them as real software with versioning, dry-run modes, and iteration.
+- Shipping docs alongside code. ADRs, READMEs, and architectural notes aren't afterthoughts; they're part of the deliverable.
+- Orchestrating long, multi-phase sessions (hybrid search, VLM pipelines, full release cycles) and staying hands-on enough to catch mistakes before they compound.
+
+WHERE I COULD DO BETTER
+- Scope boundaries are often implicit. Claude misreads what's in and out of scope because I don't always spell it out upfront. A one-liner like "only touch X, nothing else" saves a revert later.
+- Stale context bleeds between tasks. When switching topics in the same session, prior file context contaminates new requests. I should explicitly mark fresh starts.
+- The Codex review loop is too many rounds. Defining a 5-line scope contract (files that change, files that don't, acceptance test, max diff size, rollback trigger) before implementation would cut review cycles from 3-4 to 1-2.
+- I sometimes let Claude run before I've validated the plan. Adding a "show me the plan, don't touch files yet" gate would prevent wasted cycles.
+
+FEATURES I SHOULD USE MORE
+- Hooks: Wire up my confidentiality guardrail as a pre-commit hook instead of running it manually each time. I'm already doing the scan; automate the trigger.
+- Headless mode: Run recurring audits (confidentiality, doc drift, link checks) as scheduled non-interactive commands instead of burning a session on them.
+- Parallel agents: I already use agents heavily (149 invocations). Lean in harder for multi-file doc sweeps, cross-repo audits, and simultaneous lint/test/scan passes.
+- Multi-agent review loops: Instead of manually ping-ponging between Claude and Codex, spawn a sub-agent that critiques the implementation against scope boundaries before I ever see it.
+
+THE GOLDEN NUGGET
+My strongest pattern is also my biggest bottleneck. I'm great at catching Claude's mistakes in real time (wrong approaches, over-engineering, premature commits), but that vigilance costs me sessions. The move is to encode those corrections into machine-readable rules (CLAUDE.md constraints, hooks, scope contracts) so Claude catches its own mistakes. Every manual correction I make twice should become a rule I write once.

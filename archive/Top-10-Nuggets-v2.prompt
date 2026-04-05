@@ -1,0 +1,25 @@
+Read every .txt and .md file in this folder. Each file is a Claude Code usage
+insights summary from a community member. The contributor's name is the
+filename prefix before any keyword like "claude", "insights", or "code"
+(e.g., "Jane-Doe-insights.md" = Jane Doe).
+
+Produce the TOP 10 NUGGETS: the most transferable practices found across all
+contributors. Things any Claude Code user could adopt today.
+
+Rules:
+- Deduplicate. Same practice from multiple people = one nugget, multiple names.
+- Concrete and specific only. No vague advice.
+- Attribute by name.
+- If one person does something brilliant nobody else thought of, it beats a
+  common-but-obvious practice.
+
+Output as a numbered table:
+
+| #  | Nugget              | Type*    | Contributed by     | Do this                       |
+|----|---------------------|----------|--------------------|-------------------------------|
+| 1  | [short title]       | Mindset  | [Name, Name]       | [one actionable sentence]     |
+
+*Type: Mindset = how you think about AI work | Setup = what you configure once |
+Workflow = how you structure sessions
+
+After the table, add 3-5 HONORABLE MENTIONS as single-line bullets.
